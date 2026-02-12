@@ -12,6 +12,5 @@ const EmployeeSchema = new mongoose.Schema({
   netSalary: Number,
 });
 
-// 👇 Force collection name as "Employee"
-module.exports = mongoose.model("Employee", EmployeeSchema, "Employee");
-
+// 🚨 THIS LINE MUST BE EXACT
+module.exports = mongoose.model("Employee", EmployeeSchema);
